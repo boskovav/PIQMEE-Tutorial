@@ -1,11 +1,22 @@
 ---
 author: Veronika Bošková
 layout: tutorial
-level: Intermediate
 title: PIQMEE-Tutorial
 subtitle: How to efficiently analyze large data sets containing duplicates
-beastversion: 2.6.3
 tracerversion: 1.7.1
+beastversion_tutorial: 2.6.3
+workflow: Advanced analysis
+status: current
+keywords:
+- birth-death
+- skyline
+- tip dating
+- duplicate sequences
+packages:
+- PIQMEE
+domains:
+- epidemiology
+beastversion_package: '2.7'
 ---
 
 # Background
